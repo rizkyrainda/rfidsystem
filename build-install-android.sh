@@ -1,0 +1,1 @@
+flutter build apk --release --no-shrink --no-sound-null-safety --no-tree-shake-icons --verbose && adb install build/app/outputs/flutter-apk/app-release.apk
